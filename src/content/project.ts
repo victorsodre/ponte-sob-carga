@@ -1,4 +1,4 @@
-export const MIT='https://live.ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/f9a4d5764b9b0f51ffaacbdf69f7aed8_emech10_04.pdf';
+export const MIT='https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/resources/emech10_04/';
 export const FHWA='https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/14052/004.cfm';
 export const WISDOT='https://wisconsindot.gov/dtsdManuals/strct/manuals/bridge/ch28.pdf';
 export const DNIT='https://www.gov.br/dnit/pt-br/assuntos/planejamento-e-pesquisa/ipr/coletanea-de-normas/coletanea-de-normas/procedimento-pro/dnit_010_2024_pro.pdf';
